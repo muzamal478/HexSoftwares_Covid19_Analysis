@@ -1,0 +1,7 @@
+[theme]
+base = "dark"
+primaryColor = "#E694FF"  # Purple accent for buttons/links
+backgroundColor = "#00172B"  # Dark blue background
+secondaryBackgroundColor = "#0083B8"  # Blue for sidebars/sections
+textColor = "#FAFAFA"  # White text
+font = "Roboto"
